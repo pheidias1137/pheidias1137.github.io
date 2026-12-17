@@ -47,3 +47,5 @@ layout: default
     <p>Nothing here yet. Check back soon.</p>
   {% endif %}
 </section>
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7e7V2MRbjy2X9bOjXuPdKI?utm_source=generator&theme=0&si=0dc20669e74146e4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
